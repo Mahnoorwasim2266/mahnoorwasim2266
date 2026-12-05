@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi there, I'm NOOR ! 👋
+# I'm NOOR ! 👋
 
 🎓 I'm a university student passionate about technology, programming, and continuous learning.
 
